@@ -36,3 +36,10 @@ This repository is the deployment/workspace companion for the upstream [mir2x](h
 
 ## Scope and licensing
 Review the upstream repository's license and all third-party asset licenses before redistributing binaries, modified assets or a hosted service. Keep credentials, private keys, database files and production secrets out of Git.
+
+## Current status (2026-12-23)
+
+- This repository is a deployment companion; the upstream game source is maintained at https://github.com/etorth/mir2x.
+- Deployment notes and remaining blockers: [SERVER_DEPLOYMENT.md](SERVER_DEPLOYMENT.md).
+- Upstream currently states that its Android APK builds but its client does not yet run on phones. A successful APK build must not be mistaken for a playable Android client.
+- No cloud VM has been created yet. GitHub repository permissions do not grant access to a cloud-provider account.
